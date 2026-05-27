@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Madhura Jayashanka\\\\Desktop\\\\CloudMart-demo\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(ConvertTo-Csv -NoTypeInformation)",
+      "Bash(Measure-Object -Line)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Madhura Jayashanka\\\\Desktop\\\\CloudMart-demo\" -Force | ForEach-Object { $_.FullName } | Sort-Object)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Madhura Jayashanka\\\\Desktop\\\\CloudMart-demo\\\\k8s\" -Recurse | ForEach-Object { $_.FullName.Replace\\(\"c:\\\\Users\\\\Madhura Jayashanka\\\\Desktop\\\\CloudMart-demo\\\\\", \"\"\\) } | Sort-Object)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Madhura Jayashanka\\\\Desktop\\\\CloudMart-demo\\\\infra\" -Recurse | ForEach-Object { $_.FullName.Replace\\(\"c:\\\\Users\\\\Madhura Jayashanka\\\\Desktop\\\\CloudMart-demo\\\\\", \"\"\\) } | Sort-Object)",
+      "Bash(ls \"c:\\\\Users\\\\Madhura Jayashanka\\\\.claude\\\\projects\\\\c--Users-Madhura-Jayashanka-Desktop-CloudMart-demo\\\\memory\" 2>/dev/null || echo \"dir empty or missing\")",
+      "Read(//c/Users/Madhura Jayashanka/.claude/projects/c--Users-Madhura-Jayashanka-Desktop-CloudMart-demo/memory/**)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+variable "aws_region"         { type = string; default = "us-east-1" }
+variable "environment"        { type = string; default = "staging" }
+variable "team_id"            { type = string; default = "group-01" }
+variable "owner_email"        { type = string; default = "team@cloudmart.example" }
+variable "single_nat_gateway" { type = bool;   default = true }
+variable "rds_multi_az"       { type = bool;   default = false }
+variable "eks_min_nodes"      { type = number; default = 2 }
+variable "eks_max_nodes"      { type = number; default = 4 }
+variable "db_instance_class"  { type = string; default = "db.t3.micro" }
+variable "ses_from_email"     { type = string; default = "" }
+variable "alert_email"        { type = string; default = "" }
+variable "monthly_budget_usd" { type = string; default = "30" }

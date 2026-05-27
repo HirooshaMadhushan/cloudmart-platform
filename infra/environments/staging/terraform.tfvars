@@ -1,0 +1,12 @@
+environment        = "staging"
+aws_region         = "us-east-1"
+team_id            = "group-01"
+owner_email        = "madhuraweerasooriye@gmail.com"
+single_nat_gateway = true
+rds_multi_az       = false
+eks_min_nodes      = 2
+eks_max_nodes      = 4
+db_instance_class  = "db.t3.micro"
+monthly_budget_usd = "30"
+alert_email        = "madhuraweerasooriye@gmail.com"
+ses_from_email     = ""
